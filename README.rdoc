@@ -1,5 +1,12 @@
 = OpenStruct 2
 
+<b>This project is retired.</b> Ruby's own OpenStruct has since addressed the
+problems it was made for. From ostruct 0.3.0 (2020), a member can have the
+name of a built-in method, such as +class+, and the built-in is still reached
+with a trailing <tt>!</tt>, as in <tt>class!</tt>, which is the approach
+taken here. A copy no longer shares its members with the original either.
+The code remains here for reference.
+
 {Website}[http://rubyworks.github.com/ostruct2] /
 {Report Issue}[http://github.com/rubyworks/ostruct2/issues] /
 {Source Code}[http://github.com/rubyworks/ostruct2]
